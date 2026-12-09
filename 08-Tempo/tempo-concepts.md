@@ -10,7 +10,7 @@ Tempo is a distributed tracing backend that ingests and retrieves traces. A **tr
 
 In the current documented microservices mode, a **distributor** receives spans and writes them to a Kafka-compatible queue. **Live-stores** serve recent traces; **block-builders** consume data and write blocks to object storage. The **query frontend** distributes work to **queriers**, which read recent and stored data. A metrics-generator is optional.
 
-In the current documented monolithic mode, components run in one process and the distributor sends data in-process; Kafka is not required. A local filesystem backend is available for development and testing. Neither mode is confirmed for STP.
+In the current documented monolithic mode, components run in one process and the distributor sends data in-process; Kafka is not required. A local filesystem backend is available for development and testing. Neither mode is confirmed for the deployment.
 
 ## Support Perspective
 

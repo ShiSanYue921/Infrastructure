@@ -1,12 +1,12 @@
 ---
 name: middleware-command-reference
-description: "Use when creating or updating a practical command reference, troubleshooting cheat sheet, or operational runbook for STP middleware using official documentation."
+description: "Use when creating or updating a practical command reference, troubleshooting cheat sheet, or operational runbook for middleware using official documentation."
 argument-hint: "Middleware, version, environment, and operational task"
 ---
 
 # Middleware Command Reference
 
-Create concise, practical English command notes for the STP technical support squad. Follow the workspace middleware command-note instructions.
+Create concise, practical English command notes for the technical support squad. Follow the workspace middleware command-note instructions.
 
 ## Workflow
 

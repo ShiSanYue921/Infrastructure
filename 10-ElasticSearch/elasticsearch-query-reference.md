@@ -1,6 +1,6 @@
 # Elasticsearch Query Reference
 
-Read-only queries for STP support, based on Elastic's current, unversioned Elasticsearch and Kibana documentation. The deployed Elasticsearch version, operating system, deployment model, and field mappings are unknown; compatibility with the deployed version is unverified. Consult the documentation for that version before use.
+Read-only queries for technical support, based on Elastic's current, unversioned Elasticsearch and Kibana documentation. The deployed Elasticsearch version, operating system, deployment model, and field mappings are unknown; compatibility with the deployed version is unverified. Consult the documentation for that version before use.
 
 ## Before You Start
 

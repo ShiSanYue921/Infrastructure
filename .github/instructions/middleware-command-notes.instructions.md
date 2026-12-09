@@ -1,11 +1,11 @@
 ---
-description: "Use when writing or updating STP infrastructure and middleware command notes, troubleshooting guides, or operational runbooks."
+description: "Use when writing or updating infrastructure and middleware command notes, troubleshooting guides, or operational runbooks."
 applyTo: "**/*.md"
 ---
 
 # Middleware Command Notes
 
-- Write concise, practical notes in English for the STP technical support squad. Place notes in the relevant middleware folder and follow existing local conventions when present.
+- Write concise, practical notes in English for the technical support squad. Place notes in the relevant middleware folder and follow existing local conventions when present.
 - Organize commands by operational task, such as health checks, diagnostics, configuration, or recovery. Explain when to use each command and its expected result.
 - Use fenced code blocks with the appropriate shell or language. State the operating system, shell, execution location, required permissions, and version dependencies when relevant.
 - Replace environment-specific values with clearly named placeholders. Never include real credentials, tokens, private keys, or sensitive account and trade data.

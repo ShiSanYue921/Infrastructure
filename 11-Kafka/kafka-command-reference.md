@@ -1,6 +1,6 @@
 # Kafka Command Reference
 
-Read-only diagnostics for STP support. Documentation baseline: Apache Kafka **4.1** official documentation and 4.1.2 CLI source references, consulted 2026-12-10; 4.1 is an older documentation release, not a deployed-version claim. The deployed Kafka version, operating system, and deployment model are unknown; the workspace's concept note also uses 4.1 as a documentation baseline, not deployment evidence. Kafka 4.x uses KRaft, while older deployments may use ZooKeeper.
+Read-only diagnostics for technical support. Documentation baseline: Apache Kafka **4.1** official documentation and 4.1.2 CLI source references, consulted 2026-12-10; 4.1 is an older documentation release, not a deployed-version claim. The deployed Kafka version, operating system, and deployment model are unknown; the workspace's concept note also uses 4.1 as a documentation baseline, not deployment evidence. Kafka 4.x uses KRaft, while older deployments may use ZooKeeper.
 
 ## Before You Start
 

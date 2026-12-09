@@ -1,6 +1,6 @@
 # Consul Command Reference
 
-Practical, read-only first checks for STP support. Documentation baseline: HashiCorp's current, unversioned Consul command and API documentation, consulted 2026-12-10. The deployed Consul version, operating system, and deployment model are unknown; the workspace's concept note does not identify them. Verify compatibility against the installed CLI and matching server documentation.
+Practical, read-only first checks for technical support. Documentation baseline: HashiCorp's current, unversioned Consul command and API documentation, consulted 2026-12-10. The deployed Consul version, operating system, and deployment model are unknown; the workspace's concept note does not identify them. Verify compatibility against the installed CLI and matching server documentation.
 
 ## Before You Start
 

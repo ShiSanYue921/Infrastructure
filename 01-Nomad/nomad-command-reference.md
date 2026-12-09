@@ -1,6 +1,6 @@
 # Nomad Command Reference
 
-Practical, read-only first checks for STP support. Documentation baseline: HashiCorp's current, unversioned Nomad command documentation, consulted 2026-12-10. The deployed version is unknown; confirm compatibility with the server and installed CLI before use. The workspace's concept note does not identify a deployed version.
+Practical, read-only first checks for technical support. Documentation baseline: HashiCorp's current, unversioned Nomad command documentation, consulted 2026-12-10. The deployed version is unknown; confirm compatibility with the server and installed CLI before use. The workspace's concept note does not identify a deployed version.
 
 ## Before You Start
 

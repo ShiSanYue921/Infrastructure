@@ -1,6 +1,6 @@
 # Elasticsearch Command Reference
 
-Read-only operational checks for STP support. Documentation baseline: Elastic's **current unversioned Elasticsearch API documentation**, consulted 2026-12-10; this does not establish the deployed Elasticsearch version. The deployed version, edition, server OS, hosting model, and cluster topology are unknown; the workspace's concept note does not identify them. Verify the deployed version's documentation and endpoint availability before use. Managed and serverless deployments may restrict infrastructure APIs.
+Read-only operational checks for technical support. Documentation baseline: Elastic's **current unversioned Elasticsearch API documentation**, consulted 2026-12-10; this does not establish the deployed Elasticsearch version. The deployed version, edition, server OS, hosting model, and cluster topology are unknown; the workspace's concept note does not identify them. Verify the deployed version's documentation and endpoint availability before use. Managed and serverless deployments may restrict infrastructure APIs.
 
 ## Before You Start
 

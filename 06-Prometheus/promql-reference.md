@@ -1,6 +1,6 @@
 # PromQL Reference
 
-Practical read-only PromQL examples for STP support. These are expressions for the Prometheus expression browser or a compatible dashboard, not shell commands. Use an authorized account against the intended environment; select an instant query for current values or a graph for trends.
+Practical read-only PromQL examples for technical support. These are expressions for the Prometheus expression browser or a compatible dashboard, not shell commands. Use an authorized account against the intended environment; select an instant query for current values or a graph for trends.
 
 The deployed Prometheus version and application instrumentation are unknown. These examples follow the official **latest** documentation consulted on 2026-12-09; compatibility with your server is unverified. Replace `<job-name>` and `<instance-id>` inside the quotes with actual label values. The `up` and `scrape_*` examples use Prometheus-generated scrape metrics. The `http_*` examples are illustrative: verify that your application exports the named counter or classic histogram and labels before using them.
 

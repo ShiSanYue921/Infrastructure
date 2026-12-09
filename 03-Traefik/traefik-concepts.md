@@ -8,7 +8,7 @@ Traefik is a reverse proxy that routes incoming traffic to backend services. In 
 
 - A router's rule determines whether a request matches; its configured middlewares are applied in order.
 - A Traefik service is routing configuration, not necessarily an operating-system service or a single application instance.
-- A backend health check, when configured, can remove unhealthy servers from load balancing. Providers supply routing configuration; the provider used in STP is unknown.
+- A backend health check, when configured, can remove unhealthy servers from load balancing. Providers supply routing configuration; the provider used in the deployment is unknown.
 
 ## Support Perspective
 

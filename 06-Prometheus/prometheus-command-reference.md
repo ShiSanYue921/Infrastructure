@@ -1,6 +1,6 @@
 # Prometheus Command Reference
 
-Read-only operational checks for STP support. Documentation baseline: Prometheus **latest** official documentation, consulted 2026-12-10; this does not establish the deployed version. The deployed version, server OS, deployment model, and agent/server mode are unknown; the workspace's concept note does not identify them. Check version-specific documentation and endpoint availability before use.
+Read-only operational checks for technical support. Documentation baseline: Prometheus **latest** official documentation, consulted 2026-12-10; this does not establish the deployed version. The deployed version, server OS, deployment model, and agent/server mode are unknown; the workspace's concept note does not identify them. Check version-specific documentation and endpoint availability before use.
 
 ## Before You Start
 

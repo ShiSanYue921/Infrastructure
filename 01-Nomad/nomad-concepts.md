@@ -1,6 +1,6 @@
 # Nomad Concepts and Architecture
 
-This note uses HashiCorp's current unversioned Nomad documentation; the existing command reference uses a 2.1.x baseline. The linked pages were not independently verified against a pinned 2.1.x edition. The deployed version, edition, topology, and integrations are unknown; compatibility and applicability to STP are unverified.
+This note uses HashiCorp's current unversioned Nomad documentation; the existing command reference uses a 2.1.x baseline. The linked pages were not independently verified against a pinned 2.1.x edition. The deployed version, edition, topology, and integrations are unknown; compatibility and applicability to the deployment are unverified.
 
 ## Purpose and Components
 

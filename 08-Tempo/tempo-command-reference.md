@@ -1,6 +1,6 @@
 # Tempo Command Reference
 
-Read-only diagnostics for STP support. Documentation baseline: Grafana Tempo **latest** documentation, consulted 2026-12-10; this is not a deployed-version claim. The deployed Tempo version, OS, shell, tenant configuration, and monolithic or microservices deployment are unknown; the workspace's concept note does not identify them. Compatibility and endpoint availability are unverified.
+Read-only diagnostics for technical support. Documentation baseline: Grafana Tempo **latest** documentation, consulted 2026-12-10; this is not a deployed-version claim. The deployed Tempo version, OS, shell, tenant configuration, and monolithic or microservices deployment are unknown; the workspace's concept note does not identify them. Compatibility and endpoint availability are unverified.
 
 ## Before You Start
 

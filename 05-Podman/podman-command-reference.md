@@ -1,6 +1,6 @@
 # Podman Command Reference
 
-Read-only diagnostics for STP support. Documentation baseline: Podman's current `latest` online documentation, consulted 2026-12-10; this is not an installed-version claim. The installed version, operating system, and local or remote deployment model are unknown; the workspace's concept note does not identify them. Check the installed version's documentation and help before use.
+Read-only diagnostics for technical support. Documentation baseline: Podman's current `latest` online documentation, consulted 2026-12-10; this is not an installed-version claim. The installed version, operating system, and local or remote deployment model are unknown; the workspace's concept note does not identify them. Check the installed version's documentation and help before use.
 
 ## Before You Start
 

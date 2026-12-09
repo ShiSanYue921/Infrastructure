@@ -1,6 +1,6 @@
 # VictoriaMetrics Command Reference
 
-Read-only diagnostics for STP support. Documentation baseline: VictoriaMetrics **current unversioned documentation**, consulted 2026-12-10; this is not a deployed-version claim. The deployed version, operating system, shell, tenant, and single-node or cluster deployment are unknown; the workspace's concept note does not identify them. Verify compatibility and routing first.
+Read-only diagnostics for technical support. Documentation baseline: VictoriaMetrics **current unversioned documentation**, consulted 2026-12-10; this is not a deployed-version claim. The deployed version, operating system, shell, tenant, and single-node or cluster deployment are unknown; the workspace's concept note does not identify them. Verify compatibility and routing first.
 
 ## Before You Start
 

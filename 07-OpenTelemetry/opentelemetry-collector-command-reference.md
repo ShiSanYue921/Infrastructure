@@ -1,6 +1,6 @@
 # OpenTelemetry Collector Command Reference
 
-Read-only diagnostics for STP support, scoped to the **Collector**, not every OpenTelemetry SDK or backend. Documentation baseline: the current, unversioned OpenTelemetry Collector documentation, consulted 2026-12-10; no Collector product version is inferred. The deployed distribution, version, OS, configuration, and deployment model are unknown; compatibility is unverified.
+Read-only diagnostics for technical support, scoped to the **Collector**, not every OpenTelemetry SDK or backend. Documentation baseline: the current, unversioned OpenTelemetry Collector documentation, consulted 2026-12-10; no Collector product version is inferred. The deployed distribution, version, OS, configuration, and deployment model are unknown; compatibility is unverified.
 
 ## Before You Start
 

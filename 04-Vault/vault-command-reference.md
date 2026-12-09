@@ -1,6 +1,6 @@
 # Vault Command Reference
 
-Read-only diagnostics for STP support. Documentation baseline: HashiCorp Vault's current, unversioned command and API documentation, consulted 2026-12-10. This is not a Vault product-version claim. The deployed Vault and CLI versions, operating system, storage backend, and deployment model are unknown; the workspace's concept note does not identify them. Check the corresponding version's documentation and installed CLI help before use.
+Read-only diagnostics for technical support. Documentation baseline: HashiCorp Vault's current, unversioned command and API documentation, consulted 2026-12-10. This is not a Vault product-version claim. The deployed Vault and CLI versions, operating system, storage backend, and deployment model are unknown; the workspace's concept note does not identify them. Check the corresponding version's documentation and installed CLI help before use.
 
 ## Before You Start
 
