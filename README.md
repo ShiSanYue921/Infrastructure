@@ -8,8 +8,8 @@ references for health checks and troubleshooting.
 
 | Product | Concepts | Operational references |
 | --- | --- | --- |
-| Nomad | [Concepts](./01-Nomad/nomad-concepts.md) | [Commands](./01-Nomad/nomad-command-reference.md) |
-| Consul | [Concepts](./02-Consul/consul-concepts.md) | [Commands](./02-Consul/consul-command-reference.md) |
+| Nomad | [Concepts](./01-Nomad/nomad-concepts.md) | [Commands](./01-Nomad/nomad-command-reference.md), [Deployment](./01-Nomad/nomad-deployment.md) |
+| Consul | [Concepts](./02-Consul/consul-concepts.md) | [Commands](./02-Consul/consul-command-reference.md), [Deployment](./02-Consul/consul-deployment.md) |
 | Traefik | [Concepts](./03-Traefik/traefik-concepts.md) | [Health checks and troubleshooting](./03-Traefik/traefik-command-reference.md) |
 | Vault | [Concepts](./04-Vault/vault-concepts.md) | [Commands](./04-Vault/vault-command-reference.md) |
 | Podman | [Concepts](./05-Podman/podman-concepts.md) | [Commands](./05-Podman/podman-command-reference.md) |
